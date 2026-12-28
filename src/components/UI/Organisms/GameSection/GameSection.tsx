@@ -229,7 +229,7 @@ const GameSection: React.FC<Props> = ({
       key !== "1" &&
       key !== "2" &&
       filterKeys.current &&
-      !currentWord.substring(1).includes(normalizedKey)
+      !currentWord.substring(bonusLetters.current + 1).includes(normalizedKey)
     )
       return;
 
